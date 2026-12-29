@@ -6,3 +6,15 @@ html
     body
         h1 Add a new trip
         a(href="/") Return to the homepage
+        .form-wrapper
+            form(action="/update-cobj", method="POST")
+                label(for="name") Name
+                input#name(type="text", name="name")
+                label(for="destination") Destination
+                input#destination(type="text", name="destination")
+                label(for="destination_country") Destination country
+                input#destination_country(type="text", name="destination_country")
+                label(for="airline") Airline
+                input#airline(type="text", name="airline")
+                input(type="submit", value="Add trip")
+              
