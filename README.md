@@ -22,7 +22,7 @@ ___
 - Using the command line
 - Using [Git and GitHub](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
 
-I used service key since HubSpot does not allow legacy privtey apps
+I used a service key since HubSpot no longer allows new legacy private apps.
 
 ## Requirements
 - All work must be your own. During the grading process we will check the revision history. Submissions that do not meet this requirement will not be considered.
