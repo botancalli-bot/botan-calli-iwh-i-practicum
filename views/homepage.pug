@@ -1,0 +1,22 @@
+doctype html
+html
+    head
+        title= title
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 My trips
+        a(href="/update-cobj") Add to this table
+        table
+            thead
+                tr
+                    th Name
+                    th Destination
+                    th Destination country
+                    th Airline
+            tbody
+                each trip in data
+                    tr
+                        td= trip.properties.name
+                        td= trip.properties.destination
+                        td= trip.properties.destination_country
+                        td= trip.properties.airline
